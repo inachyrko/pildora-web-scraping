@@ -3,7 +3,7 @@
 Píldora formativa del Bootcamp Data Analyst Junior (02/12/2026).
 Cómo extraer datos de una página web con Python y convertirlos en un DataFrame.
 
-📊**Presentación:** Web Scraping con BeautifulSoup](presentacion.pdf)
+**Presentación:** Web Scraping con BeautifulSoup (`web_scraping_con_beautifulSoup.pdf`)
 
 ## Archivos
 
